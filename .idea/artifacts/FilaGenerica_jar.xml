@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="FilaGenerica:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/FilaGenerica_jar</output-path>
+    <root id="archive" name="FilaGenerica.jar">
+      <element id="module-output" name="FilaGenerica" />
+    </root>
+  </artifact>
+</component>
